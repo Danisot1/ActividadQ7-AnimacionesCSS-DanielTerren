@@ -1,0 +1,19 @@
+logo-guarderia.png
+- Autor: Backwoods
+- Web de origen: Flaticon (https://www.flaticon.es/iconos-gratis/guarderia)
+- Licencia: Licencia gratuita de Flaticon, con atribución obligatoria
+
+ninos.png
+- Autor: Magnific
+- Web de origen: Flaticon (https://www.flaticon.es/iconos-gratis/ninos)
+- Licencia: Licencia gratuita de Flaticon, con atribución obligatoria
+
+guarderia.png
+- Autor: Magnific
+- Web de origen: Flaticon (https://www.flaticon.es/iconos-gratis/jardin-de-infancia)
+- Licencia: Licencia gratuita de Flaticon, con atribución obligatoria
+
+pediatra.png
+- Autor: Magnific
+- Web de origen: Flaticon (https://www.flaticon.es/iconos-gratis/pediatra)
+- Licencia: Licencia gratuita de Flaticon, con atribución obligatoria
